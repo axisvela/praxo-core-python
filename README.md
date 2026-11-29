@@ -9,10 +9,9 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo-core` |
 | Registry | [PyPI](https://pypi.org/project/praxo-core/0.11.2/) |
 | Install | `pip install praxo-core==0.11.2` |
-| Source version | `0.11.2` |
+| Source version | `0.12.0` |
 | Published version | `0.11.2` |
-| Publication status | published |
-| Canonical source tag | [`python/v0.11.2`](https://github.com/axisvela/praxo-core/tree/python/v0.11.2) |
+| Publication status | published 0.11.2; source 0.12.0 is unreleased and untagged |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.2.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/python/ |
