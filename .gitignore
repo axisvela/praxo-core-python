@@ -5,3 +5,14 @@ node_modules/
 __pycache__/
 *.pyc
 *.pyo
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+id_rsa
+id_ed25519
