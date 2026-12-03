@@ -7,11 +7,11 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Field | Value |
 | --- | --- |
 | Package | `praxo-core` |
-| Registry | [PyPI](https://pypi.org/project/praxo-core/0.12.0/) |
-| Install | `pip install praxo-core==0.12.0` |
+| Registry | [PyPI](https://pypi.org/project/praxo-core/0.13.0/) |
+| Install | `pip install praxo-core==0.13.0` |
 | Source version | `0.13.0` |
-| Published version | `0.12.0` |
-| Publication status | published 0.12.0; source tag python/v0.13.0 |
+| Published version | `0.13.0` |
+| Publication status | published 0.13.0; source tag python/v0.13.0 |
 | Canonical source tag | [`python/v0.13.0`](https://github.com/axisvela/praxo-core/tree/python/v0.13.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.2.0` |
@@ -31,7 +31,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 Install the published package:
 
 ```bash
-pip install praxo-core==0.12.0
+pip install praxo-core==0.13.0
 ```
 
 ```python
@@ -89,7 +89,7 @@ Runnable examples live under [`language/python/examples`](language/python/exampl
 | --- | --- |
 | [advanced-delegation](language/python/examples/advanced-delegation) | This example shows an application-level parent/child agent pattern. The parent agent may call a `delegate` tool but not the child's `record` tool. The delegate tool runs a child agent with its own tool scope, policy, and fixture model. |
 | [checkpoint](language/python/examples/checkpoint) | This example uses published PyPI `praxo-core==0.9.0` to keep checkpoint storage application-owned while using the SDK allowlist for payload encoding. |
-| [consumer](language/python/examples/consumer) | This starter installs `praxo-core==0.12.0` from PyPI in a dedicated virtual environment. It does not import the repository's Python implementation. Use Python 3.11 or newer. No runtime dependency other than PRAXO-CORE is needed. |
+| [consumer](language/python/examples/consumer) | This starter installs `praxo-core==0.13.0` from PyPI in a dedicated virtual environment. It does not import the repository's Python implementation. Use Python 3.11 or newer. No runtime dependency other than PRAXO-CORE is needed. |
 | [event-sink](language/python/examples/event-sink) | This example uses published PyPI `praxo-core==0.9.0` to observe agent lifecycle and tool events without coupling the agent to a logging or telemetry backend. |
 | [hitl](language/python/examples/hitl) | This example demonstrates a write tool that requires human approval: |
 | [identity-policy](language/python/examples/identity-policy) | This example uses published PyPI `praxo-core==0.9.0` to bind a trusted principal to Core policy authorization. The application owns authentication and principal storage; Core only calls the policy hook. |
