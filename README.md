@@ -142,7 +142,12 @@ Scenario-oriented tutorials live under `language/python/Tutorial`. Planning cont
 
 ## Reference Applications
 
-No accepted end-to-end reference application is recorded for this language yet. Candidate goals are tracked in the [Reference Application Portfolio](https://axisvela.github.io/praxo-core/project/planning/roadmap/#reference-application-portfolio).
+Reference application sources live under `language/python/application`. See each README for implementation scope and validation status.
+
+| Path | What it shows |
+| --- | --- |
+| [application](language/python/application) | PRAXO-CORE (praxo-core, praxocore) can run inside a Python web application without owning its users, database or business effects. |
+| [django-service-desk](language/python/application/django-service-desk) | An AI-native Django reference application. An authenticated member selects a tenant-bound ticket; the agent reads only that ticket and proposes a review-only resolution. A different user with `desk.review_draft` approves or rejects it. Drafts and audit rows persist through the Django ORM, and the agent never executes remediation. |
 
 ## Verify
 
