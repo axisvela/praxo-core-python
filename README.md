@@ -40,6 +40,7 @@ import asyncio
 from praxo.agent import Agent, AgentOptions, Session
 from praxo.event import Event
 from praxo.model import Message, Response, Usage
+from praxo.policy import Decision, FuncHook
 from praxo.tool import FuncTool, Registry
 
 
@@ -56,8 +57,15 @@ class LogSink:
 async def main() -> None:
     tools = Registry()
     tools.register(FuncTool("echo", "Echo input", lambda args: args))
+    policy = FuncHook(lambda action: Decision(
+        allowed=action.kind == "model.generate"
+        or (action.kind == "tool.invoke" and action.tool_name == "echo")
+    ))
     agent = Agent(
-        AgentOptions(model=EchoModel(), tools=tools, events=LogSink())
+        AgentOptions(
+            model=EchoModel(), tools=tools, events=LogSink(),
+            allowed_tools=["echo"], policy=policy,
+        )
     )
     result = await agent.run(Session(id="session-1"), "hi")
     print(result.output, result.steps, result.usage)
