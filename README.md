@@ -8,7 +8,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | --- | --- |
 | Package | `praxo-core` |
 | Registry | [PyPI](https://pypi.org/project/praxo-core/0.17.0/) |
-| Install | `pip install praxo-core==0.17.0` |
+| Install | `pip install praxo-core` |
 | Source version | `0.18.0` |
 | Published version | `0.17.0` |
 | Publication status | published 0.17.0; source tag python/v0.18.0 |
@@ -31,7 +31,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 Install the published package:
 
 ```bash
-pip install praxo-core==0.17.0
+pip install praxo-core
 ```
 
 ```python
