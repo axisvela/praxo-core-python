@@ -9,12 +9,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo-core` |
 | Registry | [PyPI](https://pypi.org/project/praxo-core/) |
 | Install | `pip install praxo-core` |
-| Current version | `0.28.0` |
+| Current version | `0.29.0` |
 | Registry publication | published |
-| Publication status | published 0.28.0; source tag python/v0.28.0; portable configuration |
-| Canonical source tag | [`python/v0.28.0`](https://github.com/axisvela/praxo-core/tree/python/v0.28.0) |
+| Publication status | published 0.28.0; source tag python/v0.29.0; portable configuration |
+| Canonical source tag | `python/v0.29.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/python/ |
 | License | MIT |
 
@@ -86,7 +86,7 @@ See the [full Python README](language/python/README.md) for complete installatio
 | MCP client | native | `praxo.adapters.mcp.MCPClient`; stdio, plus `mcp_http.StreamableHTTPTransport` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `praxo.adapters.harmovela.HarmovelaSink` |
 | OpenTelemetry sink | native (transport seam) | `praxo.adapters.otel.OtelSink` and `OtelMetrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `praxo.delegation.SubagentManager` |
+| Subagent delegation | native (governed) | `praxo.contract04.DelegationManager`; shared DTOs in `praxo.delegation`; legacy `SubagentManager` removed |
 | Retriever | native | `praxo.retriever.Document` and `Retriever` |
 
 ## Examples

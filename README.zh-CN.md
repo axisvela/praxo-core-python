@@ -11,12 +11,12 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `praxo-core` |
 | 注册表 | [PyPI](https://pypi.org/project/praxo-core/) |
 | 安装 | `pip install praxo-core` |
-| 当前源码版本 | `0.28.0` |
+| 当前源码版本 | `0.29.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.28.0; source tag python/v0.28.0; portable configuration |
-| 规范源码标签 | [`python/v0.28.0`](https://github.com/axisvela/praxo-core/tree/python/v0.28.0) |
+| 发布状态 | published 0.28.0; source tag python/v0.29.0; portable configuration |
+| 规范源码标签 | `python/v0.29.0`（暂存，尚未创建） |
 | 层级 | Core |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/python/) / [English](https://axisvela.github.io/praxo-core/languages/python/) |
 | 许可证 | MIT |
 
@@ -40,7 +40,7 @@ pip install praxo-core
 | MCP client | native | `praxo.adapters.mcp.MCPClient`; stdio, plus `mcp_http.StreamableHTTPTransport` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `praxo.adapters.harmovela.HarmovelaSink` |
 | OpenTelemetry sink | native (transport seam) | `praxo.adapters.otel.OtelSink` and `OtelMetrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `praxo.delegation.SubagentManager` |
+| Subagent delegation | native (governed) | `praxo.contract04.DelegationManager`; shared DTOs in `praxo.delegation`; legacy `SubagentManager` removed |
 | Retriever | native | `praxo.retriever.Document` and `Retriever` |
 
 ## 示例与教程
